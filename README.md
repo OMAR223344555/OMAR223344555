@@ -1,18 +1,21 @@
-![header](https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a5f&height=150&section=header&text=Omar%20Mohamed&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Junior%20Flutter%20Developer%20%C2%B7%20Egypt&descSize=18&descAlignY=65)
+![header](https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a5f&height=150&section=header&text=Omar%20Mohamed&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Web%20Developer%20%C2%B7%20Egypt&descSize=18&descAlignY=65)
 
 ### About
-Junior Flutter developer based in Egypt. I also work in web development and machine learning.
+Web developer based in Egypt, studying health information at Borg Al-Arab Technological University. I build responsive Arabic websites and a Django-based healthcare web application.
+
+### Projects
+| Project | What it is | Links |
+|---|---|---|
+| **Chronicare** | File management web app for patients with chronic conditions: patient, doctor and admin portals, Django REST backend, Arabic/English | [Code](https://github.com/OMAR223344555/chronicare-app) · [Live](https://omar223344555.github.io/chronicare-app/) |
+| **Dental Clinic Website** | Arabic responsive clinic site with appointment booking | [Code](https://github.com/OMAR223344555/dental-clinic-site) · [Live](https://omar223344555.github.io/dental-clinic-site/) |
+| **Law Firm Landing Page** | Arabic responsive landing page with consultation form | [Code](https://github.com/OMAR223344555/lawyer-landing-page) · [Live](https://omar223344555.github.io/lawyer-landing-page/) |
+| **Specialty Coffee Store** | Arabic demo online store | [Code](https://github.com/OMAR223344555/coffee-shop-store) · [Live](https://omar223344555.github.io/coffee-shop-store/) |
 
 ### Skills
 <table>
-<tr><td><b>Mobile</b></td><td><img src="https://img.shields.io/badge/Flutter-1e3a5f?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"></td></tr>
-<tr><td><b>Web development</b></td><td><img src="https://img.shields.io/badge/HTML-1e3a5f?style=flat-square&logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-1e3a5f?style=flat-square&logo=css3&logoColor=white" alt="CSS"> <img src="https://img.shields.io/badge/JavaScript-1e3a5f?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/Django-1e3a5f?style=flat-square&logo=django&logoColor=white" alt="Django"></td></tr>
-<tr><td><b>Programming languages</b></td><td><img src="https://img.shields.io/badge/Python-1e3a5f?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/C++-1e3a5f?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/Java-1e3a5f?style=flat-square&logo=openjdk&logoColor=white" alt="Java"></td></tr>
-<tr><td><b>Machine learning and deep learning</b></td><td><img src="https://img.shields.io/badge/TensorFlow-1e3a5f?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"></td></tr>
+<tr><td><b>Web</b></td><td><img src="https://img.shields.io/badge/HTML-1e3a5f?style=flat-square&logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-1e3a5f?style=flat-square&logo=css3&logoColor=white" alt="CSS"> <img src="https://img.shields.io/badge/JavaScript-1e3a5f?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"></td></tr>
+<tr><td><b>Backend</b></td><td><img src="https://img.shields.io/badge/Python-1e3a5f?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Django-1e3a5f?style=flat-square&logo=django&logoColor=white" alt="Django"></td></tr>
 </table>
 
-### Spoken languages
+### Languages
 Arabic · English
-
-### Connect
-[github.com/OMAR223344555](https://github.com/OMAR223344555)
