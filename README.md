@@ -1,7 +1,7 @@
-![header](https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a5f&height=150&section=header&text=Omar%20Mohamed&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Web%20%26%20Flutter%20Developer%20%C2%B7%20Egypt&descSize=18&descAlignY=65)
+![header](https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a5f&height=150&section=header&text=Omar%20Mohamed&fontSize=44&fontColor=ffffff&fontAlignY=42&desc=Web%20%26%20Mobile%20Application%20Developer%20%C2%B7%20Egypt&descSize=18&descAlignY=65)
 
 ### About
-Web and Flutter developer based in Egypt, studying health information at Borg Al-Arab Technological University. I build responsive Arabic websites and a Django-based healthcare web application.
+Web and mobile application developer (Flutter) based in Egypt, studying health information at Borg Al-Arab Technological University. I build responsive Arabic websites and a Django-based healthcare web application.
 
 ### Projects
 | Project | What it is | Links |
@@ -13,8 +13,8 @@ Web and Flutter developer based in Egypt, studying health information at Borg Al
 
 ### Skills
 <table>
-<tr><td><b>Mobile</b></td><td><img src="https://img.shields.io/badge/Flutter-1e3a5f?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"></td></tr>
 <tr><td><b>Web</b></td><td><img src="https://img.shields.io/badge/HTML-1e3a5f?style=flat-square&logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-1e3a5f?style=flat-square&logo=css3&logoColor=white" alt="CSS"> <img src="https://img.shields.io/badge/JavaScript-1e3a5f?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"></td></tr>
+<tr><td><b>Mobile</b></td><td><img src="https://img.shields.io/badge/Flutter-1e3a5f?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"></td></tr>
 <tr><td><b>Backend</b></td><td><img src="https://img.shields.io/badge/Python-1e3a5f?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Django-1e3a5f?style=flat-square&logo=django&logoColor=white" alt="Django"></td></tr>
 </table>
 
